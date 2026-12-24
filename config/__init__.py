@@ -1,0 +1,1 @@
+# Paani Alert configuration package
